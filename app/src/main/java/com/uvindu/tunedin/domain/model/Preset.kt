@@ -1,5 +1,12 @@
 package com.uvindu.tunedin.domain.model
 
+enum class PresetOrigin {
+    AUTOEQ,
+    MANUAL,
+    IMPORTED,
+    BUILTIN,
+}
+
 data class Preset(
     val id: Long = 0,
     val iemId: Long,
