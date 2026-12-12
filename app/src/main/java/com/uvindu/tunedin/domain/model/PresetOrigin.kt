@@ -1,4 +1,4 @@
-package com.uvindu.tunedin.model
+package com.uvindu.tunedin.domain.model
 
 enum class PresetOrigin {
     AUTOEQ,

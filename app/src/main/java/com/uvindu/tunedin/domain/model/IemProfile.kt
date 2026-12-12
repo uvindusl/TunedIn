@@ -1,4 +1,4 @@
-package com.uvindu.tunedin.model
+package com.uvindu.tunedin.domain.model
 
 // data class for the Users Iem Profile
 data class IemProfile(

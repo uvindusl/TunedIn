@@ -1,4 +1,4 @@
-package com.uvindu.tunedin.model
+package com.uvindu.tunedin.domain.model
 
 data class TargetCurve(
     val id: Long = 0,
