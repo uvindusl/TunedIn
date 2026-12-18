@@ -1,6 +1,7 @@
 package com.uvindu.tunedin.di
 
 import android.content.Context
+import com.uvindu.tunedin.audio.router.DeviceRouter
 import com.uvindu.tunedin.data.db.DatabaseSeeder
 import com.uvindu.tunedin.data.db.TunedInUserDatabase
 import com.uvindu.tunedin.data.prefs.SettingsDataStore
@@ -34,6 +35,10 @@ class AppContainer(context: Context) {
 
     val deviceBindingRepository: DeviceBindingRepository by lazy {
         DeviceBindingRepository(database.deviceBindingDao())
+    }
+
+    val deviceRouter: DeviceRouter by lazy {
+        DeviceRouter(appContext)
     }
 
     val databaseSeeder: DatabaseSeeder by lazy {
